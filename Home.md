@@ -1,1 +1,1 @@
-Welcome to the kagome wiki!
+* [FAQ](../FAQ)
