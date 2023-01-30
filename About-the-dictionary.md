@@ -1,8 +1,8 @@
+# About the dictionary of Kagome
+
 > From:
 > - [辞書について](https://zenn.dev/ikawaha/books/kagome-v2-japanese-tokenizer/viewer/dictionary) | Chapter 07 | [実践：形態素解析 kagome v2](https://zenn.dev/ikawaha/books/kagome-v2-japanese-tokenizer) @ Zenn.dev
 > - [issue comment @ Issue #277](https://github.com/ikawaha/kagome/issues/277#issuecomment-1399196921)
-
-# About the dictionary of Kagome
 
 The `kagome` module provides [dictionaries](https://github.com/ikawaha/kagome-dict) in a format that can be embedded in Go programs.
 
