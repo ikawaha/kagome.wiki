@@ -6,6 +6,8 @@ Dictionaries in `kagome` are a "set of morphemes" of [dict.Dict](https://pkg.go.
 
 IPADIC has a vocabulary of about 400,000 words and UniDIC about 750,000; **IPADIC is suitable for memory-limited environments and most use cases**, while **UniDIC is more suitable for splitting words when searching** by its shorter lexical units.
 
+This means that `UniDIC` is more efficient than `IPADIC` if the main purpose is to use the `Wakachi()` function.
+
 For both pros and cons of the dictionary, see "[About the dictionary](https://github.com/ikawaha/kagome/wiki/About-the-dictionary)" | kagome | Wiki @ GitHub
 
 ## What is the difference between `Tokenizer.Analyze()` and `Tokenizer.Tokenize()`?
