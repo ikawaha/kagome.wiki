@@ -1,3 +1,12 @@
+## What the disadvantages/advantages of the different dictionaries are?
+
+> - From [issue comment @ issue #277](https://github.com/ikawaha/kagome/issues/277#issuecomment-1398692460)
+
+Dictionaries in `kagome` are a "set of morphemes" of [dict.Dict](https://pkg.go.dev/github.com/ikawaha/kagome-dict/dict#Dict) type, and the differences are the information contained in the dictionary.
+
+IPADIC has a vocabulary of about 400,000 words and UniDIC about 750,000; **IPADIC is suitable for memory-limited environments and most use cases**, while **UniDIC is more suitable for splitting words when searching** by its shorter lexical units.
+
+For both pros and cons of the dictionary, see "[About the dictionary](https://github.com/ikawaha/kagome/wiki/About-the-dictionary)" | kagome | Wiki @ GitHub
 
 ## What is the difference between `Tokenizer.Analyze()` and `Tokenizer.Tokenize()`?
 
