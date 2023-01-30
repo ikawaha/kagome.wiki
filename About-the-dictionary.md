@@ -174,30 +174,6 @@ The difference between the two dictionaries, `IPA` and `Uni`, is illustrated by 
 
 Both are correct and mean the same thing, such as "I drank apple juice".
 
-But, sensibly, "`りんごジュース`" is easier to read than "`リンゴジュース`" because the words are visually separated (katakana-hiranaga-mixture vs all-in-katakana).
-
-And both dictionaries include the word "`りんご`" and "`リンゴ`" as a noun (`名詞`).
-
-```shellsession
-$ # IPA DICT
-$ echo "りんご" | kagome -sysdict ipa
-りんご	名詞,一般,*,*,*,*,りんご,リンゴ,リンゴ
-EOS
-
-$ echo "リンゴ" | kagome -sysdict ipa
-リンゴ	名詞,一般,*,*,*,*,リンゴ,リンゴ,リンゴ
-EOS
-
-$ # UNI DICT
-$ echo "りんご" | kagome -sysdict uni
-りんご	名詞,普通名詞,一般,*,*,*,リンゴ,林檎,りんご,リンゴ,りんご,リンゴ,漢,*,*,*,*
-EOS
-
-$ echo "リンゴ" | kagome -sysdict uni
-リンゴ	名詞,普通名詞,一般,*,*,*,リンゴ,林檎,リンゴ,リンゴ,リンゴ,リンゴ,漢,*,*,*,*
-EOS
-```
-
 And here comes the problem.
 
 ```shellsession
@@ -248,6 +224,30 @@ $ echo "リンゴジュースを飲んだ。" | kagome -sysdict uni
 飲ん	動詞,一般,*,*,五段-マ行,連用形-撥音便,ノム,飲む,飲ん,ノン,飲む,ノム,和,*,*,*,*
 だ	助動詞,*,*,*,助動詞-タ,終止形-一般,タ,た,だ,ダ,だ,ダ,和,*,*,*,*
 。	補助記号,句点,*,*,*,*,,。,。,,。,,記号,*,*,*,*
+EOS
+```
+
+But, sensibly, "`りんごジュース`" is easier to read than "`リンゴジュース`" because the words are visually separated (katakana-hiranaga-mixture vs all-in-katakana).
+
+And both dictionaries include the word "`りんご`" and "`リンゴ`" as a noun (`名詞`).
+
+```shellsession
+$ # IPA DICT
+$ echo "りんご" | kagome -sysdict ipa
+りんご	名詞,一般,*,*,*,*,りんご,リンゴ,リンゴ
+EOS
+
+$ echo "リンゴ" | kagome -sysdict ipa
+リンゴ	名詞,一般,*,*,*,*,リンゴ,リンゴ,リンゴ
+EOS
+
+$ # UNI DICT
+$ echo "りんご" | kagome -sysdict uni
+りんご	名詞,普通名詞,一般,*,*,*,リンゴ,林檎,りんご,リンゴ,りんご,リンゴ,漢,*,*,*,*
+EOS
+
+$ echo "リンゴ" | kagome -sysdict uni
+リンゴ	名詞,普通名詞,一般,*,*,*,リンゴ,林檎,リンゴ,リンゴ,リンゴ,リンゴ,漢,*,*,*,*
 EOS
 ```
 
