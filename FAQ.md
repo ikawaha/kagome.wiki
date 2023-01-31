@@ -8,7 +8,7 @@ IPADIC has a vocabulary of about 400,000 words and UniDIC about 750,000; **IPADI
 
 This means that `UniDIC` is more efficient than `IPADIC` if the main purpose is to use the `Wakachi()` function.
 
-For both pros and cons of the dictionary, see "[About the dictionary](https://github.com/ikawaha/kagome/wiki/About-the-dictionary)" | kagome | Wiki @ GitHub
+For more pros and cons of the dictionaries, see "[About the dictionary](https://github.com/ikawaha/kagome/wiki/About-the-dictionary)" | kagome | Wiki @ GitHub
 
 ## What is the difference between `Tokenizer.Analyze()` and `Tokenizer.Tokenize()`?
 
