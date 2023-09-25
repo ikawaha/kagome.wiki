@@ -160,9 +160,9 @@ This is because the purpose of morphological analysis is different.
 - [NINJAL](https://www.ninjal.ac.jp/english/) (National Institute of Japanese Language and Linguistics)
 - [BCCWJ](https://clrd.ninjal.ac.jp/bccwj/en/index.html) (Balanced Corpus of Contemporary Written Japanese)
 
-This "short units" is known that the **division is too short to be used in "natural language processing"** for syntactic and semantic analysis.
+These "short units" are known to be **too short** to be used in "natural language processing" for syntactic and semantic analysis.
 
-Therefore, IPADIC is faster and more convenient in most use cases, and it is understandable that some people argue that UniDIC is less accurate than IPADIC.
+It is therefore understandable why some people claim that UniDIC is less accurate than IPADIC. In this respect, IPADIC is faster and more convenient for most use cases.
 
 ## Advantage and use cases of UniDIC
 
