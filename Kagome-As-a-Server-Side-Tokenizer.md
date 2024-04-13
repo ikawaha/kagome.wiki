@@ -10,7 +10,7 @@ This means that the `kagome` command is not suitable for use in shell scripts th
 
 In that case serving `kagome` as a server via `kagome server` command is a better option.
 
-See also the use of [Kagome in WebAssembly](https://ikawaha.github.io/kagome/) and its responsiveness.
+- See also the use of [Kagome in WebAssembly](https://ikawaha.github.io/kagome/) and its responsiveness.
 
 ## Benchmark
 
