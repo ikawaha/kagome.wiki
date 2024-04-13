@@ -41,9 +41,11 @@ $ curl -XPUT localhost:6060/tokenize -d'{"sentence":"すもももももももも
 ```shellsession
 $ # Prepare data to PUT
 $ echo '{"sentence":"すもももももももものうち", "mode":"normal"}' > put.json
+```
 
+```shellsession
 $ # Run bench mark
-$ ab -n10000 -c100 -uput.json http://localhost:8888/tokenize
+$ ab -n10000 -c100 -uput.json http://localhost:6060/tokenize
 This is ApacheBench, Version 2.3 <$Revision: 1903618 $>
 Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
 Licensed to The Apache Software Foundation, http://www.apache.org/
