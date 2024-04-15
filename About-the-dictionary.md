@@ -153,9 +153,9 @@ $ echo "私は日本人です。" | kagome -sysdict uni
 EOS
 ```
 
-This is because the purpose of morphological analysis is different.
+Note the difference between "日本人" and "日本" + "人". This is because the purpose of morphological analysis is different.
 
-**UniDIC is a dictionary based on "short units"** (<ruby><code>短単位</code><rt>たんたんい</rt></ruby>) defined by the [NINJAL](https://www.ninjal.ac.jp/english/) to facilitate the collection of examples for the [BCCWJ](https://clrd.ninjal.ac.jp/bccwj/en/index.html).
+The latter **UniDIC is a dictionary based on "short units"** (<ruby><code>短単位</code><rt>たんたんい</rt></ruby>) defined by the [NINJAL](https://www.ninjal.ac.jp/english/) to facilitate the collection of examples for the [BCCWJ](https://clrd.ninjal.ac.jp/bccwj/en/index.html).
 
 - [NINJAL](https://www.ninjal.ac.jp/english/) (National Institute of Japanese Language and Linguistics)
 - [BCCWJ](https://clrd.ninjal.ac.jp/bccwj/en/index.html) (Balanced Corpus of Contemporary Written Japanese)
