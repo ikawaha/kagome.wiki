@@ -4,7 +4,7 @@ The goal of Kagome is to create an easy-to-use and fast tokenizer, which is why 
 
 **Kagome itself performs the tokenization quickly**. However, the loading time of the application binary can be a bottleneck.
 
-For example, the `kagome` command line tool is 124MB in size. This is because the binary includes the dictionary data.
+For example, the `kagome` command line tool is 124MB in size. This is because the binary includes two dictionaries, IPA and Uni.
 
 This means that the `kagome` command is not suitable for use in shell scripts that are called many times in succession, as loading the binary files takes a considerable amount of time.
 
