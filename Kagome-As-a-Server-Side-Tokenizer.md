@@ -44,7 +44,7 @@ $ echo '{"sentence":"すもももももももものうち", "mode":"normal"}' > 
 ```
 
 ```shellsession
-$ # Run bench mark
+$ # Run bench mark (expecting 100 users requesting 100 request at the same time)
 $ ab -n10000 -c100 -uput.json http://localhost:6060/tokenize
 This is ApacheBench, Version 2.3 <$Revision: 1903618 $>
 Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
