@@ -14,17 +14,21 @@ For more pros and cons of the dictionaries, see "[About the dictionary](https://
 
 > - From [issue #293](https://github.com/ikawaha/kagome/issues/293#issuecomment-1297255056)
 
-`t.Tokenize(s)` is an alias of `t.Analyze(s, tokenizer.Normal)`. The argument "`tokenizer.Normal`" describes the segmentation mode during analysis.
+Simply `t.Tokenize(s)` is an alias of `t.Analyze(s, tokenizer.Normal)`.
 
-`kagome` has some [segmentation modes](https://github.com/ikawaha/kagome#segmentation-mode-for-search).
+The argument "`tokenizer.Normal`" describes the [segmentation modes](https://github.com/ikawaha/kagome?tab=readme-ov-file#segmentation-modes) (splitting strategies) during analysis.
 
-- Normal: Regular segmentation
-- Search: Use a heuristic to do additional segmentation useful for search
-- Extended: Similar to search mode, but also uni-gram unknown words
+`kagome` has some segmentation mode.
+
+- **Normal:** Regular segmentation
+- **Search:** Use a heuristic to do additional segmentation useful for search
+- **Extended:** Similar to search mode, but also uni-gram unknown words
 
 ## What is the difference between `Tokenizer.Wakati()` and `Tokenizer.Tokenize()`?
 
 > - From [issue #274](https://github.com/ikawaha/kagome/issues/274#issuecomment-1195519237)
+
+`Wakati()` gives you just the words, while `Tokenize()` gives the words plus full linguistic details like part-of-speech.
 
 As you may know, most Asian texts are not word-separated. The word "`wakati`" means "[word divide](https://en.wikipedia.org/wiki/Word_divider
 )" in Japanese. Thus, `wakati` helps to divide the text into word tokens. Imagine the following.
