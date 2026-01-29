@@ -1,7 +1,7 @@
 > [!IMPORTANT]
 > This article is intended for users who want to *experiment with Kagome from Python*, not for production packaging. But feel free to edit or extend it as needed.
 
-# Simple usage of `kagome` as C library from Python
+# Simple usage of Python binding for Kagome
 
 [Kagome](https://github.com/ikawaha/kagome) can be compiled as a C shared library and used from Python via [FFI](https://en.wikipedia.org/wiki/Foreign_function_interface) (Foreign Function Interface).
 
